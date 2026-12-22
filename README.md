@@ -17,3 +17,7 @@ Tools Used:
 
 Objective 
 To transform raw sales data into actionable business insights and support data-driven and decision-making.
+
+## E-Commerce Sales Dashboard
+![E-Commerce Dashboard](Purooshottam-E-Commerce-dashboard.png)
+
