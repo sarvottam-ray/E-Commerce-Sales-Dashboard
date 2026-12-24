@@ -11,7 +11,7 @@ Key Highlights :
 
 Tools Used: 
 - Microsoft Power BI
-- Power querry
+- Power Query 
 - Dax
 - Excel
 
